@@ -2,7 +2,7 @@ name: Atualizar Hallo EPG
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 */3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -20,8 +20,10 @@ jobs:
         with:
           python-version: '3.x'
 
-      - name: Instalar bibliotecas
-        run: pip install beautifulsoup4
+      - name: Instalar Playwright e navegador
+        run: |
+          pip install playwright
+          playwright install chromium
 
       - name: Gerar XML do EPG
         run: python halloepg/baixar_epg.py
