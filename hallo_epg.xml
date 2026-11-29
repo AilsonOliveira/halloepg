@@ -1,147 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="HalloEPG">
-  <channel id="hallo_classic"><display-name>Hallo Classic</display-name></channel>
-  <channel id="hallo_series"><display-name>Hallo Series</display-name></channel>
-  <channel id="hallo_anime"><display-name>Hallo Anime</display-name></channel>
-  <channel id="hallo_doc"><display-name>Hallo Doc</display-name></channel>
-  <channel id="hallo_movies"><display-name>Hallo Movies</display-name></channel>
-  <channel id="hallo_dorama"><display-name>Hallo Dorama</display-name></channel>
-  <channel id="hallo_movies_2"><display-name>Hallo Movies 2</display-name></channel>
-  <channel id="hallo_brasil"><display-name>Hallo Brasil</display-name></channel>
-  <channel id="hallo_music"><display-name>Hallo Music</display-name></channel>
-  <programme start="20261129050000 -0300" stop="20261129062000 -0300" channel="hallo_classic">
-    <title lang="pt">Drama de Estúdio</title>
-  </programme>
-  <programme start="20261129062000 -0300" stop="20261129074000 -0300" channel="hallo_classic">
-    <title lang="pt">Musicais Clássicos</title>
-  </programme>
-  <programme start="20261129074000 -0300" stop="20261129090000 -0300" channel="hallo_classic">
-    <title lang="pt">Suspense Hitchcockiano</title>
-  </programme>
-  <programme start="20261129090000 -0300" stop="20261129102000 -0300" channel="hallo_classic">
-    <title lang="pt">Sessão da Tarde Vintage</title>
-  </programme>
-  <programme start="20261129102000 -0300" stop="20261129114000 -0300" channel="hallo_classic">
-    <title lang="pt">Noir Noturno</title>
-  </programme>
-  <programme start="20261129050000 -0300" stop="20261129062000 -0300" channel="hallo_series">
-    <title lang="pt">Clássicos da TV</title>
-  </programme>
-  <programme start="20261129062000 -0300" stop="20261129074000 -0300" channel="hallo_series">
-    <title lang="pt">Médicos &amp;amp; Hospitais</title>
-  </programme>
-  <programme start="20261129074000 -0300" stop="20261129090000 -0300" channel="hallo_series">
-    <title lang="pt">Vida Jovem</title>
-  </programme>
-  <programme start="20261129090000 -0300" stop="20261129102000 -0300" channel="hallo_series">
-    <title lang="pt">Maratona Drama</title>
-  </programme>
-  <programme start="20261129102000 -0300" stop="20261129114000 -0300" channel="hallo_series">
-    <title lang="pt">Comédia em Série</title>
-  </programme>
-  <programme start="20261129050000 -0300" stop="20261129062000 -0300" channel="hallo_anime">
-    <title lang="pt">Ficção Científica</title>
-  </programme>
-  <programme start="20261129062000 -0300" stop="20261129074000 -0300" channel="hallo_anime">
-    <title lang="pt">Slice of Life</title>
-  </programme>
-  <programme start="20261129074000 -0300" stop="20261129090000 -0300" channel="hallo_anime">
-    <title lang="pt">Clássicos do Anime</title>
-  </programme>
-  <programme start="20261129090000 -0300" stop="20261129102000 -0300" channel="hallo_anime">
-    <title lang="pt">Ação Shōnen</title>
-  </programme>
-  <programme start="20261129102000 -0300" stop="20261129114000 -0300" channel="hallo_anime">
-    <title lang="pt">Aventura Fantástica</title>
-  </programme>
-  <programme start="20261129050000 -0300" stop="20261129062000 -0300" channel="hallo_doc">
-    <title lang="pt">Ciência &amp;amp; Tecnologia</title>
-  </programme>
-  <programme start="20261129062000 -0300" stop="20261129074000 -0300" channel="hallo_doc">
-    <title lang="pt">Mistérios da Terra</title>
-  </programme>
-  <programme start="20261129074000 -0300" stop="20261129090000 -0300" channel="hallo_doc">
-    <title lang="pt">Grandes Biografias</title>
-  </programme>
-  <programme start="20261129090000 -0300" stop="20261129102000 -0300" channel="hallo_doc">
-    <title lang="pt">Natureza Selvagem</title>
-  </programme>
-  <programme start="20261129102000 -0300" stop="20261129114000 -0300" channel="hallo_doc">
-    <title lang="pt">Universo &amp;amp; Cosmos</title>
-  </programme>
-  <programme start="20261129050000 -0300" stop="20261129062000 -0300" channel="hallo_movies">
-    <title lang="pt">Ficção Científica</title>
-  </programme>
-  <programme start="20261129062000 -0300" stop="20261129074000 -0300" channel="hallo_movies">
-    <title lang="pt">Terror &amp;amp; Mistério</title>
-  </programme>
-  <programme start="20261129074000 -0300" stop="20261129090000 -0300" channel="hallo_movies">
-    <title lang="pt">Aventura Épica</title>
-  </programme>
-  <programme start="20261129090000 -0300" stop="20261129102000 -0300" channel="hallo_movies">
-    <title lang="pt">Grandes Blockbusters</title>
-  </programme>
-  <programme start="20261129102000 -0300" stop="20261129114000 -0300" channel="hallo_movies">
-    <title lang="pt">Thriller Noturno</title>
-  </programme>
-  <programme start="20261129050000 -0300" stop="20261129062000 -0300" channel="hallo_dorama">
-    <title lang="pt">Mistério Coreano</title>
-  </programme>
-  <programme start="20261129062000 -0300" stop="20261129074000 -0300" channel="hallo_dorama">
-    <title lang="pt">Dorama Corporativo</title>
-  </programme>
-  <programme start="20261129074000 -0300" stop="20261129090000 -0300" channel="hallo_dorama">
-    <title lang="pt">Comédia Romântica Asiática</title>
-  </programme>
-  <programme start="20261129090000 -0300" stop="20261129102000 -0300" channel="hallo_dorama">
-    <title lang="pt">K-Drama Romance</title>
-  </programme>
-  <programme start="20261129102000 -0300" stop="20261129114000 -0300" channel="hallo_dorama">
-    <title lang="pt">Dorama Histórico</title>
-  </programme>
-  <programme start="20261129050000 -0300" stop="20261129062000 -0300" channel="hallo_movies_2">
-    <title lang="pt">Cult Movie</title>
-  </programme>
-  <programme start="20261129062000 -0300" stop="20261129074000 -0300" channel="hallo_movies_2">
-    <title lang="pt">Documentário em Longa</title>
-  </programme>
-  <programme start="20261129074000 -0300" stop="20261129090000 -0300" channel="hallo_movies_2">
-    <title lang="pt">Noite B</title>
-  </programme>
-  <programme start="20261129090000 -0300" stop="20261129102000 -0300" channel="hallo_movies_2">
-    <title lang="pt">Cinema Autoral</title>
-  </programme>
-  <programme start="20261129102000 -0300" stop="20261129114000 -0300" channel="hallo_movies_2">
-    <title lang="pt">Cinema Independente</title>
-  </programme>
-  <programme start="20261129050000 -0300" stop="20261129062000 -0300" channel="hallo_brasil">
-    <title lang="pt">Especial Nordeste</title>
-  </programme>
-  <programme start="20261129062000 -0300" stop="20261129074000 -0300" channel="hallo_brasil">
-    <title lang="pt">Minisséries BR</title>
-  </programme>
-  <programme start="20261129074000 -0300" stop="20261129090000 -0300" channel="hallo_brasil">
-    <title lang="pt">Cinema Novo</title>
-  </programme>
-  <programme start="20261129090000 -0300" stop="20261129102000 -0300" channel="hallo_brasil">
-    <title lang="pt">Cinema Nacional</title>
-  </programme>
-  <programme start="20261129102000 -0300" stop="20261129114000 -0300" channel="hallo_brasil">
-    <title lang="pt">Documentário Brasil</title>
-  </programme>
-  <programme start="20261129050000 -0300" stop="20261129062000 -0300" channel="hallo_music">
-    <title lang="pt">MPB Clássicos</title>
-  </programme>
-  <programme start="20261129062000 -0300" stop="20261129074000 -0300" channel="hallo_music">
-    <title lang="pt">Jazz &amp;amp; Bossa</title>
-  </programme>
-  <programme start="20261129074000 -0300" stop="20261129090000 -0300" channel="hallo_music">
-    <title lang="pt">Eletrônica dos 90</title>
-  </programme>
-  <programme start="20261129090000 -0300" stop="20261129102000 -0300" channel="hallo_music">
-    <title lang="pt">Rock anos 80 Brasil</title>
-  </programme>
-  <programme start="20261129102000 -0300" stop="20261129114000 -0300" channel="hallo_music">
-    <title lang="pt">Rock anos 80 Internacional</title>
-  </programme>
+<!DOCTYPE tv SYSTEM "xmltv.dtd">
+<tv generator-info-name="HalloEPG" generator-info-url="http://hallo.tv.br">
+  <channel id="hallo_classic">
+    <display-name lang="pt">Hallo Classic</display-name>
+    <icon src="http://hallo.tv.br"/>
+  </channel>
+  <channel id="hallo_series">
+    <display-name lang="pt">Hallo Series</display-name>
+    <icon src="http://hallo.tv.br"/>
+  </channel>
+  <channel id="hallo_anime">
+    <display-name lang="pt">Hallo Anime</display-name>
+    <icon src="http://hallo.tv.br"/>
+  </channel>
+  <channel id="hallo_doc">
+    <display-name lang="pt">Hallo Doc</display-name>
+    <icon src="http://hallo.tv.br"/>
+  </channel>
+  <channel id="hallo_movies">
+    <display-name lang="pt">Hallo Movies</display-name>
+    <icon src="http://hallo.tv.br"/>
+  </channel>
+  <channel id="hallo_dorama">
+    <display-name lang="pt">Hallo Dorama</display-name>
+    <icon src="http://hallo.tv.br"/>
+  </channel>
+  <channel id="hallo_movies_2">
+    <display-name lang="pt">Hallo Movies 2</display-name>
+    <icon src="http://hallo.tv.br"/>
+  </channel>
+  <channel id="hallo_brasil">
+    <display-name lang="pt">Hallo Brasil</display-name>
+    <icon src="http://hallo.tv.br"/>
+  </channel>
+  <channel id="hallo_music">
+    <display-name lang="pt">Hallo Music</display-name>
+    <icon src="http://hallo.tv.br"/>
+  </channel>
 </tv>
