@@ -1,0 +1,35 @@
+name: Atualizar Hallo EPG
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Instalar bibliotecas
+        run: pip install beautifulsoup4
+
+      - name: Gerar XML do EPG
+        run: python halloepg/baixar_epg.py
+
+      - name: Salvar EPG atualizado no GitHub
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add hallo_epg.xml
+          git commit -m "Atualização automática do Hallo EPG" || exit 0
+          git push
