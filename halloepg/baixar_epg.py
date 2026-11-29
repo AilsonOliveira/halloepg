@@ -3,7 +3,7 @@ import html
 from datetime import datetime, timedelta
 from playwright.sync_api import sync_playwright
 
-URL = "http://hallo.tv.br"
+URL = "http://hallo.tv.br/programacao.php"
 
 with sync_playwright() as p:
     browser = p.chromium.launch(headless=True)
