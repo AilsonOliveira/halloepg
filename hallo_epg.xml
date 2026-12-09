@@ -37,184 +37,184 @@
     <display-name lang="pt">Hallo Music</display-name>
     <icon src="http://hallo.tv.br"/>
   </channel>
-  <programme start="20261209234000 -0300" stop="20261210010000 -0300" channel="hallo_classic">
-    <title lang="pt">Drama de Estúdio</title>
-    <desc lang="pt">Programação Drama de Estúdio na HALLO TV.</desc>
-  </programme>
-  <programme start="20261209010000 -0300" stop="20261209022000 -0300" channel="hallo_classic">
+  <programme start="20261209114000 -0300" stop="20261209130000 -0300" channel="hallo_classic">
     <title lang="pt">Épicos de Hollywood</title>
     <desc lang="pt">Programação Épicos de Hollywood na HALLO TV.</desc>
   </programme>
-  <programme start="20261209022000 -0300" stop="20261209034000 -0300" channel="hallo_classic">
+  <programme start="20261209130000 -0300" stop="20261209142000 -0300" channel="hallo_classic">
     <title lang="pt">Drama de Estúdio</title>
     <desc lang="pt">Programação Drama de Estúdio na HALLO TV.</desc>
   </programme>
-  <programme start="20261209034000 -0300" stop="20261209050000 -0300" channel="hallo_classic">
+  <programme start="20261209142000 -0300" stop="20261209154000 -0300" channel="hallo_classic">
     <title lang="pt">Musicais Clássicos</title>
     <desc lang="pt">Programação Musicais Clássicos na HALLO TV.</desc>
   </programme>
-  <programme start="20261209050000 -0300" stop="20261209062000 -0300" channel="hallo_classic">
+  <programme start="20261209154000 -0300" stop="20261209170000 -0300" channel="hallo_classic">
     <title lang="pt">Suspense Hitchcockiano</title>
     <desc lang="pt">Programação Suspense Hitchcockiano na HALLO TV.</desc>
   </programme>
-  <programme start="20261209234000 -0300" stop="20261210010000 -0300" channel="hallo_series">
-    <title lang="pt">Clássicos da TV</title>
-    <desc lang="pt">Programação Clássicos da TV na HALLO TV.</desc>
+  <programme start="20261209170000 -0300" stop="20261209182000 -0300" channel="hallo_classic">
+    <title lang="pt">Sessão da Tarde Vintage</title>
+    <desc lang="pt">Programação Sessão da Tarde Vintage na HALLO TV.</desc>
   </programme>
-  <programme start="20261209010000 -0300" stop="20261209022000 -0300" channel="hallo_series">
+  <programme start="20261209114000 -0300" stop="20261209130000 -0300" channel="hallo_series">
     <title lang="pt">Família &amp;amp; Relações</title>
     <desc lang="pt">Programação Família &amp;amp; Relações na HALLO TV.</desc>
   </programme>
-  <programme start="20261209022000 -0300" stop="20261209034000 -0300" channel="hallo_series">
+  <programme start="20261209130000 -0300" stop="20261209142000 -0300" channel="hallo_series">
     <title lang="pt">Clássicos da TV</title>
     <desc lang="pt">Programação Clássicos da TV na HALLO TV.</desc>
   </programme>
-  <programme start="20261209034000 -0300" stop="20261209050000 -0300" channel="hallo_series">
+  <programme start="20261209142000 -0300" stop="20261209154000 -0300" channel="hallo_series">
     <title lang="pt">Médicos &amp;amp; Hospitais</title>
     <desc lang="pt">Programação Médicos &amp;amp; Hospitais na HALLO TV.</desc>
   </programme>
-  <programme start="20261209050000 -0300" stop="20261209062000 -0300" channel="hallo_series">
+  <programme start="20261209154000 -0300" stop="20261209170000 -0300" channel="hallo_series">
     <title lang="pt">Vida Jovem</title>
     <desc lang="pt">Programação Vida Jovem na HALLO TV.</desc>
   </programme>
-  <programme start="20261209234000 -0300" stop="20261210010000 -0300" channel="hallo_anime">
-    <title lang="pt">Ficção Científica</title>
-    <desc lang="pt">Programação Ficção Científica na HALLO TV.</desc>
+  <programme start="20261209170000 -0300" stop="20261209182000 -0300" channel="hallo_series">
+    <title lang="pt">Maratona Drama</title>
+    <desc lang="pt">Programação Maratona Drama na HALLO TV.</desc>
   </programme>
-  <programme start="20261209010000 -0300" stop="20261209022000 -0300" channel="hallo_anime">
+  <programme start="20261209114000 -0300" stop="20261209130000 -0300" channel="hallo_anime">
     <title lang="pt">Mecha &amp;amp; Robôs</title>
     <desc lang="pt">Programação Mecha &amp;amp; Robôs na HALLO TV.</desc>
   </programme>
-  <programme start="20261209022000 -0300" stop="20261209034000 -0300" channel="hallo_anime">
+  <programme start="20261209130000 -0300" stop="20261209142000 -0300" channel="hallo_anime">
     <title lang="pt">Ficção Científica</title>
     <desc lang="pt">Programação Ficção Científica na HALLO TV.</desc>
   </programme>
-  <programme start="20261209034000 -0300" stop="20261209050000 -0300" channel="hallo_anime">
+  <programme start="20261209142000 -0300" stop="20261209154000 -0300" channel="hallo_anime">
     <title lang="pt">Slice of Life</title>
     <desc lang="pt">Programação Slice of Life na HALLO TV.</desc>
   </programme>
-  <programme start="20261209050000 -0300" stop="20261209062000 -0300" channel="hallo_anime">
+  <programme start="20261209154000 -0300" stop="20261209170000 -0300" channel="hallo_anime">
     <title lang="pt">Clássicos do Anime</title>
     <desc lang="pt">Programação Clássicos do Anime na HALLO TV.</desc>
   </programme>
-  <programme start="20261209234000 -0300" stop="20261210010000 -0300" channel="hallo_doc">
-    <title lang="pt">Ciência &amp;amp; Tecnologia</title>
-    <desc lang="pt">Programação Ciência &amp;amp; Tecnologia na HALLO TV.</desc>
+  <programme start="20261209170000 -0300" stop="20261209182000 -0300" channel="hallo_anime">
+    <title lang="pt">Ação Shōnen</title>
+    <desc lang="pt">Programação Ação Shōnen na HALLO TV.</desc>
   </programme>
-  <programme start="20261209010000 -0300" stop="20261209022000 -0300" channel="hallo_doc">
+  <programme start="20261209114000 -0300" stop="20261209130000 -0300" channel="hallo_doc">
     <title lang="pt">Vida Animal</title>
     <desc lang="pt">Programação Vida Animal na HALLO TV.</desc>
   </programme>
-  <programme start="20261209022000 -0300" stop="20261209034000 -0300" channel="hallo_doc">
+  <programme start="20261209130000 -0300" stop="20261209142000 -0300" channel="hallo_doc">
     <title lang="pt">Ciência &amp;amp; Tecnologia</title>
     <desc lang="pt">Programação Ciência &amp;amp; Tecnologia na HALLO TV.</desc>
   </programme>
-  <programme start="20261209034000 -0300" stop="20261209050000 -0300" channel="hallo_doc">
+  <programme start="20261209142000 -0300" stop="20261209154000 -0300" channel="hallo_doc">
     <title lang="pt">Mistérios da Terra</title>
     <desc lang="pt">Programação Mistérios da Terra na HALLO TV.</desc>
   </programme>
-  <programme start="20261209050000 -0300" stop="20261209062000 -0300" channel="hallo_doc">
+  <programme start="20261209154000 -0300" stop="20261209170000 -0300" channel="hallo_doc">
     <title lang="pt">Grandes Biografias</title>
     <desc lang="pt">Programação Grandes Biografias na HALLO TV.</desc>
   </programme>
-  <programme start="20261209234000 -0300" stop="20261210010000 -0300" channel="hallo_movies">
-    <title lang="pt">Ficção Científica</title>
-    <desc lang="pt">Programação Ficção Científica na HALLO TV.</desc>
+  <programme start="20261209170000 -0300" stop="20261209182000 -0300" channel="hallo_doc">
+    <title lang="pt">Natureza Selvagem</title>
+    <desc lang="pt">Programação Natureza Selvagem na HALLO TV.</desc>
   </programme>
-  <programme start="20261209010000 -0300" stop="20261209022000 -0300" channel="hallo_movies">
+  <programme start="20261209114000 -0300" stop="20261209130000 -0300" channel="hallo_movies">
     <title lang="pt">Drama Autoral</title>
     <desc lang="pt">Programação Drama Autoral na HALLO TV.</desc>
   </programme>
-  <programme start="20261209022000 -0300" stop="20261209034000 -0300" channel="hallo_movies">
+  <programme start="20261209130000 -0300" stop="20261209142000 -0300" channel="hallo_movies">
     <title lang="pt">Ficção Científica</title>
     <desc lang="pt">Programação Ficção Científica na HALLO TV.</desc>
   </programme>
-  <programme start="20261209034000 -0300" stop="20261209050000 -0300" channel="hallo_movies">
+  <programme start="20261209142000 -0300" stop="20261209154000 -0300" channel="hallo_movies">
     <title lang="pt">Terror &amp;amp; Mistério</title>
     <desc lang="pt">Programação Terror &amp;amp; Mistério na HALLO TV.</desc>
   </programme>
-  <programme start="20261209050000 -0300" stop="20261209062000 -0300" channel="hallo_movies">
+  <programme start="20261209154000 -0300" stop="20261209170000 -0300" channel="hallo_movies">
     <title lang="pt">Aventura Épica</title>
     <desc lang="pt">Programação Aventura Épica na HALLO TV.</desc>
   </programme>
-  <programme start="20261209234000 -0300" stop="20261210010000 -0300" channel="hallo_dorama">
-    <title lang="pt">Mistério Coreano</title>
-    <desc lang="pt">Programação Mistério Coreano na HALLO TV.</desc>
+  <programme start="20261209170000 -0300" stop="20261209182000 -0300" channel="hallo_movies">
+    <title lang="pt">Grandes Blockbusters</title>
+    <desc lang="pt">Programação Grandes Blockbusters na HALLO TV.</desc>
   </programme>
-  <programme start="20261209010000 -0300" stop="20261209022000 -0300" channel="hallo_dorama">
+  <programme start="20261209114000 -0300" stop="20261209130000 -0300" channel="hallo_dorama">
     <title lang="pt">Dorama Médico</title>
     <desc lang="pt">Programação Dorama Médico na HALLO TV.</desc>
   </programme>
-  <programme start="20261209022000 -0300" stop="20261209034000 -0300" channel="hallo_dorama">
+  <programme start="20261209130000 -0300" stop="20261209142000 -0300" channel="hallo_dorama">
     <title lang="pt">Mistério Coreano</title>
     <desc lang="pt">Programação Mistério Coreano na HALLO TV.</desc>
   </programme>
-  <programme start="20261209034000 -0300" stop="20261209050000 -0300" channel="hallo_dorama">
+  <programme start="20261209142000 -0300" stop="20261209154000 -0300" channel="hallo_dorama">
     <title lang="pt">Dorama Corporativo</title>
     <desc lang="pt">Programação Dorama Corporativo na HALLO TV.</desc>
   </programme>
-  <programme start="20261209050000 -0300" stop="20261209062000 -0300" channel="hallo_dorama">
+  <programme start="20261209154000 -0300" stop="20261209170000 -0300" channel="hallo_dorama">
     <title lang="pt">Comédia Romântica Asiática</title>
     <desc lang="pt">Programação Comédia Romântica Asiática na HALLO TV.</desc>
   </programme>
-  <programme start="20261209234000 -0300" stop="20261210010000 -0300" channel="hallo_movies_2">
-    <title lang="pt">Cult Movie</title>
-    <desc lang="pt">Programação Cult Movie na HALLO TV.</desc>
+  <programme start="20261209170000 -0300" stop="20261209182000 -0300" channel="hallo_dorama">
+    <title lang="pt">K-Drama Romance</title>
+    <desc lang="pt">Programação K-Drama Romance na HALLO TV.</desc>
   </programme>
-  <programme start="20261209010000 -0300" stop="20261209022000 -0300" channel="hallo_movies_2">
+  <programme start="20261209114000 -0300" stop="20261209130000 -0300" channel="hallo_movies_2">
     <title lang="pt">Cinema Asiático</title>
     <desc lang="pt">Programação Cinema Asiático na HALLO TV.</desc>
   </programme>
-  <programme start="20261209022000 -0300" stop="20261209034000 -0300" channel="hallo_movies_2">
+  <programme start="20261209130000 -0300" stop="20261209142000 -0300" channel="hallo_movies_2">
     <title lang="pt">Cult Movie</title>
     <desc lang="pt">Programação Cult Movie na HALLO TV.</desc>
   </programme>
-  <programme start="20261209034000 -0300" stop="20261209050000 -0300" channel="hallo_movies_2">
+  <programme start="20261209142000 -0300" stop="20261209154000 -0300" channel="hallo_movies_2">
     <title lang="pt">Documentário em Longa</title>
     <desc lang="pt">Programação Documentário em Longa na HALLO TV.</desc>
   </programme>
-  <programme start="20261209050000 -0300" stop="20261209062000 -0300" channel="hallo_movies_2">
+  <programme start="20261209154000 -0300" stop="20261209170000 -0300" channel="hallo_movies_2">
     <title lang="pt">Noite B</title>
     <desc lang="pt">Programação Noite B na HALLO TV.</desc>
   </programme>
-  <programme start="20261209234000 -0300" stop="20261210010000 -0300" channel="hallo_brasil">
-    <title lang="pt">Especial Nordeste</title>
-    <desc lang="pt">Programação Especial Nordeste na HALLO TV.</desc>
+  <programme start="20261209170000 -0300" stop="20261209182000 -0300" channel="hallo_movies_2">
+    <title lang="pt">Cinema Autoral</title>
+    <desc lang="pt">Programação Cinema Autoral na HALLO TV.</desc>
   </programme>
-  <programme start="20261209010000 -0300" stop="20261209022000 -0300" channel="hallo_brasil">
+  <programme start="20261209114000 -0300" stop="20261209130000 -0300" channel="hallo_brasil">
     <title lang="pt">Novo Cinema Brasil</title>
     <desc lang="pt">Programação Novo Cinema Brasil na HALLO TV.</desc>
   </programme>
-  <programme start="20261209022000 -0300" stop="20261209034000 -0300" channel="hallo_brasil">
+  <programme start="20261209130000 -0300" stop="20261209142000 -0300" channel="hallo_brasil">
     <title lang="pt">Especial Nordeste</title>
     <desc lang="pt">Programação Especial Nordeste na HALLO TV.</desc>
   </programme>
-  <programme start="20261209034000 -0300" stop="20261209050000 -0300" channel="hallo_brasil">
+  <programme start="20261209142000 -0300" stop="20261209154000 -0300" channel="hallo_brasil">
     <title lang="pt">Minisséries BR</title>
     <desc lang="pt">Programação Minisséries BR na HALLO TV.</desc>
   </programme>
-  <programme start="20261209050000 -0300" stop="20261209062000 -0300" channel="hallo_brasil">
+  <programme start="20261209154000 -0300" stop="20261209170000 -0300" channel="hallo_brasil">
     <title lang="pt">Cinema Novo</title>
     <desc lang="pt">Programação Cinema Novo na HALLO TV.</desc>
   </programme>
-  <programme start="20261209234000 -0300" stop="20261210010000 -0300" channel="hallo_music">
-    <title lang="pt">MPB Clássicos</title>
-    <desc lang="pt">Programação MPB Clássicos na HALLO TV.</desc>
+  <programme start="20261209170000 -0300" stop="20261209182000 -0300" channel="hallo_brasil">
+    <title lang="pt">Cinema Nacional</title>
+    <desc lang="pt">Programação Cinema Nacional na HALLO TV.</desc>
   </programme>
-  <programme start="20261209010000 -0300" stop="20261209022000 -0300" channel="hallo_music">
+  <programme start="20261209114000 -0300" stop="20261209130000 -0300" channel="hallo_music">
     <title lang="pt">Pop dos 90</title>
     <desc lang="pt">Programação Pop dos 90 na HALLO TV.</desc>
   </programme>
-  <programme start="20261209022000 -0300" stop="20261209034000 -0300" channel="hallo_music">
+  <programme start="20261209130000 -0300" stop="20261209142000 -0300" channel="hallo_music">
     <title lang="pt">MPB Clássicos</title>
     <desc lang="pt">Programação MPB Clássicos na HALLO TV.</desc>
   </programme>
-  <programme start="20261209034000 -0300" stop="20261209050000 -0300" channel="hallo_music">
+  <programme start="20261209142000 -0300" stop="20261209154000 -0300" channel="hallo_music">
     <title lang="pt">Jazz &amp;amp; Bossa</title>
     <desc lang="pt">Programação Jazz &amp;amp; Bossa na HALLO TV.</desc>
   </programme>
-  <programme start="20261209050000 -0300" stop="20261209062000 -0300" channel="hallo_music">
+  <programme start="20261209154000 -0300" stop="20261209170000 -0300" channel="hallo_music">
     <title lang="pt">Eletrônica dos 90</title>
     <desc lang="pt">Programação Eletrônica dos 90 na HALLO TV.</desc>
+  </programme>
+  <programme start="20261209170000 -0300" stop="20261209182000 -0300" channel="hallo_music">
+    <title lang="pt">Rock anos 80 Brasil</title>
+    <desc lang="pt">Programação Rock anos 80 Brasil na HALLO TV.</desc>
   </programme>
 </tv>
