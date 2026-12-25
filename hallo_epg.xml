@@ -37,208 +37,204 @@
     <display-name lang="pt">Hallo Music</display-name>
     <icon src="http://hallo.tv.br"/>
   </channel>
-  <programme start="20261224113200 -0300" stop="20261224131700 -0300" channel="hallo_classic">
-    <title lang="pt">Tudo Por Uma Esmeralda</title>
-    <desc lang="pt">Programação Tudo Por Uma Esmeralda na HALLO TV.</desc>
-  </programme>
-  <programme start="20261224131700 -0300" stop="20261224152100 -0300" channel="hallo_classic">
-    <title lang="pt">Tubarão</title>
-    <desc lang="pt">Programação Tubarão na HALLO TV.</desc>
-  </programme>
-  <programme start="20261224152100 -0300" stop="20261224165500 -0300" channel="hallo_classic">
-    <title lang="pt">Ruas de Fogo</title>
-    <desc lang="pt">Programação Ruas de Fogo na HALLO TV.</desc>
-  </programme>
   <programme start="20261224165500 -0300" stop="20261224191300 -0300" channel="hallo_classic">
     <title lang="pt">A Máscara do Zorro</title>
     <desc lang="pt">Programação A Máscara do Zorro na HALLO TV.</desc>
   </programme>
-  <programme start="20261224112800 -0300" stop="20261224121600 -0300" channel="hallo_series">
-    <title lang="pt">MacGyver - Profissão: Perigo: O Pródigo</title>
-    <desc lang="pt">Programação MacGyver - Profissão: Perigo: O Pródigo na HALLO TV.</desc>
+  <programme start="20261224191300 -0300" stop="20261224211100 -0300" channel="hallo_classic">
+    <title lang="pt">Hitch: Conselheiro Amoroso</title>
+    <desc lang="pt">Programação Hitch: Conselheiro Amoroso na HALLO TV.</desc>
   </programme>
-  <programme start="20261224121600 -0300" stop="20261224130200 -0300" channel="hallo_series">
-    <title lang="pt">MacGyver - Profissão: Perigo: O Alvo é MacGyver</title>
-    <desc lang="pt">Programação MacGyver - Profissão: Perigo: O Alvo é MacGyver na HALLO TV.</desc>
+  <programme start="20261224211100 -0300" stop="20261224230100 -0300" channel="hallo_classic">
+    <title lang="pt">Serena</title>
+    <desc lang="pt">Programação Serena na HALLO TV.</desc>
   </programme>
-  <programme start="20261224130200 -0300" stop="20261224135000 -0300" channel="hallo_series">
-    <title lang="pt">MacGyver - Profissão: Perigo: Pesadelos</title>
-    <desc lang="pt">Programação MacGyver - Profissão: Perigo: Pesadelos na HALLO TV.</desc>
+  <programme start="20261224175700 -0300" stop="20261224184000 -0300" channel="hallo_series">
+    <title lang="pt">Lost: Seja Qual For o Caso</title>
+    <desc lang="pt">Programação Lost: Seja Qual For o Caso na HALLO TV.</desc>
   </programme>
-  <programme start="20261224135000 -0300" stop="20261224143700 -0300" channel="hallo_series">
-    <title lang="pt">MacGyver - Profissão: Perigo: Minha Vez de Morrer</title>
-    <desc lang="pt">Programação MacGyver - Profissão: Perigo: Minha Vez de Morrer na HALLO TV.</desc>
+  <programme start="20261224184000 -0300" stop="20261224192300 -0300" channel="hallo_series">
+    <title lang="pt">Lost: Corações e Mentes</title>
+    <desc lang="pt">Programação Lost: Corações e Mentes na HALLO TV.</desc>
   </programme>
-  <programme start="20261224144000 -0300" stop="20261224150200 -0300" channel="hallo_series">
-    <title lang="pt">Grey&#x27;s Anatomy: Quem Está Interessado em Quem?</title>
-    <desc lang="pt">Programação Grey&#x27;s Anatomy: Quem Está Interessado em Quem? na HALLO TV.</desc>
+  <programme start="20261224192700 -0300" stop="20261224195200 -0300" channel="hallo_series">
+    <title lang="pt">A Feiticeira: Cuidado, Sinal Vermelho</title>
+    <desc lang="pt">Programação A Feiticeira: Cuidado, Sinal Vermelho na HALLO TV.</desc>
   </programme>
-  <programme start="20261224152300 -0300" stop="20261224154500 -0300" channel="hallo_series">
-    <title lang="pt">ER: Plantão Médico: O Presente</title>
-    <desc lang="pt">Programação ER: Plantão Médico: O Presente na HALLO TV.</desc>
+  <programme start="20261224195200 -0300" stop="20261224201800 -0300" channel="hallo_series">
+    <title lang="pt">A Feiticeira: Quem é a Feiticeira?</title>
+    <desc lang="pt">Programação A Feiticeira: Quem é a Feiticeira? na HALLO TV.</desc>
   </programme>
-  <programme start="20261224154800 -0300" stop="20261224163200 -0300" channel="hallo_series">
-    <title lang="pt">Lost: Solitário</title>
-    <desc lang="pt">Programação Lost: Solitário na HALLO TV.</desc>
+  <programme start="20261224201800 -0300" stop="20261224204400 -0300" channel="hallo_series">
+    <title lang="pt">A Feiticeira: Ciúme, Monstro de Olhos Verdes</title>
+    <desc lang="pt">Programação A Feiticeira: Ciúme, Monstro de Olhos Verdes na HALLO TV.</desc>
   </programme>
-  <programme start="20261224163200 -0300" stop="20261224171500 -0300" channel="hallo_series">
-    <title lang="pt">Lost: Criada Por Outro</title>
-    <desc lang="pt">Programação Lost: Criada Por Outro na HALLO TV.</desc>
+  <programme start="20261224204400 -0300" stop="20261224210900 -0300" channel="hallo_series">
+    <title lang="pt">A Feiticeira: Carros Não São Vassouras</title>
+    <desc lang="pt">Programação A Feiticeira: Carros Não São Vassouras na HALLO TV.</desc>
   </programme>
-  <programme start="20261224171500 -0300" stop="20261224175700 -0300" channel="hallo_series">
-    <title lang="pt">Lost: Todos os Melhores Cowboys Têm Problemas Com o Pai</title>
-    <desc lang="pt">Programação Lost: Todos os Melhores Cowboys Têm Problemas Com o Pai na HALLO TV.</desc>
+  <programme start="20261224210900 -0300" stop="20261224213500 -0300" channel="hallo_series">
+    <title lang="pt">A Feiticeira: Quanto Mais Velha, Melhor a Bruxa</title>
+    <desc lang="pt">Programação A Feiticeira: Quanto Mais Velha, Melhor a Bruxa na HALLO TV.</desc>
   </programme>
-  <programme start="20261224115600 -0300" stop="20261224121700 -0300" channel="hallo_anime">
-    <title lang="pt">Dragon Ball Z: Ocorre um Milagre! A Transformação de Gohan</title>
-    <desc lang="pt">Programação Dragon Ball Z: Ocorre um Milagre! A Transformação de Gohan na HALLO TV.</desc>
+  <programme start="20261224213800 -0300" stop="20261224222700 -0300" channel="hallo_series">
+    <title lang="pt">As Aventuras de Sarah Jane</title>
+    <desc lang="pt">Programação As Aventuras de Sarah Jane na HALLO TV.</desc>
   </programme>
-  <programme start="20261224121700 -0300" stop="20261224123700 -0300" channel="hallo_anime">
+  <programme start="20261224222700 -0300" stop="20261224231500 -0300" channel="hallo_series">
+    <title lang="pt">As Aventuras de Sarah Jane</title>
+    <desc lang="pt">Programação As Aventuras de Sarah Jane na HALLO TV.</desc>
+  </programme>
+  <programme start="20261224231500 -0300" stop="20261225000400 -0300" channel="hallo_series">
+    <title lang="pt">As Aventuras de Sarah Jane</title>
+    <desc lang="pt">Programação As Aventuras de Sarah Jane na HALLO TV.</desc>
+  </programme>
+  <programme start="20261224173700 -0300" stop="20261224180100 -0300" channel="hallo_anime">
+    <title lang="pt">Rave Master: Episódio 45</title>
+    <desc lang="pt">Programação Rave Master: Episódio 45 na HALLO TV.</desc>
+  </programme>
+  <programme start="20261224182500 -0300" stop="20261224184800 -0300" channel="hallo_anime">
+    <title lang="pt">Rave Master: Episódio 47</title>
+    <desc lang="pt">Programação Rave Master: Episódio 47 na HALLO TV.</desc>
+  </programme>
+  <programme start="20261224184800 -0300" stop="20261224191200 -0300" channel="hallo_anime">
+    <title lang="pt">Rave Master: Episódio 48</title>
+    <desc lang="pt">Programação Rave Master: Episódio 48 na HALLO TV.</desc>
+  </programme>
+  <programme start="20261224191200 -0300" stop="20261224193600 -0300" channel="hallo_anime">
+    <title lang="pt">Rave Master: Episódio 49</title>
+    <desc lang="pt">Programação Rave Master: Episódio 49 na HALLO TV.</desc>
+  </programme>
+  <programme start="20261224195700 -0300" stop="20261224201800 -0300" channel="hallo_anime">
     <title lang="pt">Dragon Ball Z: Vamos ao Planeta de Piccolo!</title>
     <desc lang="pt">Programação Dragon Ball Z: Vamos ao Planeta de Piccolo! na HALLO TV.</desc>
   </programme>
-  <programme start="20261224125800 -0300" stop="20261224131900 -0300" channel="hallo_anime">
-    <title lang="pt">Dragon Ball Z: Vamos Para Namekusei!</title>
-    <desc lang="pt">Programação Dragon Ball Z: Vamos Para Namekusei! na HALLO TV.</desc>
+  <programme start="20261224201800 -0300" stop="20261224203900 -0300" channel="hallo_anime">
+    <title lang="pt">Dragon Ball Z: Um Lugar Misterioso Chamado Yunzabit! Vamos Procurar a Nave Espacial de Kami-Sama!</title>
+    <desc lang="pt">Programação Dragon Ball Z: Um Lugar Misterioso Chamado Yunzabit! Vamos Procurar a Nave Espacial de Kami-Sama! na HALLO TV.</desc>
   </programme>
-  <programme start="20261224131900 -0300" stop="20261224133900 -0300" channel="hallo_anime">
+  <programme start="20261224205900 -0300" stop="20261224212000 -0300" channel="hallo_anime">
     <title lang="pt">Dragon Ball Z: Serão Amigos ou Inimigos? Os Garotos Daquela Misteriosa Nave Espacial</title>
     <desc lang="pt">Programação Dragon Ball Z: Serão Amigos ou Inimigos? Os Garotos Daquela Misteriosa Nave Espacial na HALLO TV.</desc>
   </programme>
-  <programme start="20261224134000 -0300" stop="20261224140300 -0300" channel="hallo_anime">
+  <programme start="20261224212000 -0300" stop="20261224214400 -0300" channel="hallo_anime">
     <title lang="pt">Naruto: O Assassino da Névoa!</title>
     <desc lang="pt">Programação Naruto: O Assassino da Névoa! na HALLO TV.</desc>
   </programme>
-  <programme start="20261224142700 -0300" stop="20261224145100 -0300" channel="hallo_anime">
+  <programme start="20261224214400 -0300" stop="20261224220800 -0300" channel="hallo_anime">
+    <title lang="pt">Naruto: O Juramento de Dor</title>
+    <desc lang="pt">Programação Naruto: O Juramento de Dor na HALLO TV.</desc>
+  </programme>
+  <programme start="20261224220800 -0300" stop="20261224223100 -0300" channel="hallo_anime">
     <title lang="pt">Naruto: Kakashi: O Guerreiro Sharingan</title>
     <desc lang="pt">Programação Naruto: Kakashi: O Guerreiro Sharingan na HALLO TV.</desc>
   </programme>
-  <programme start="20261224145100 -0300" stop="20261224151400 -0300" channel="hallo_anime">
-    <title lang="pt">Naruto: A Floresta do Chakra</title>
-    <desc lang="pt">Programação Naruto: A Floresta do Chakra na HALLO TV.</desc>
-  </programme>
-  <programme start="20261224151400 -0300" stop="20261224153800 -0300" channel="hallo_anime">
+  <programme start="20261224225500 -0300" stop="20261224231800 -0300" channel="hallo_anime">
     <title lang="pt">Naruto: A Terra Onde uma Vez um Herói Viveu</title>
     <desc lang="pt">Programação Naruto: A Terra Onde uma Vez um Herói Viveu na HALLO TV.</desc>
   </programme>
-  <programme start="20261224153800 -0300" stop="20261224160200 -0300" channel="hallo_anime">
+  <programme start="20261224231900 -0300" stop="20261224234200 -0300" channel="hallo_anime">
     <title lang="pt">Yu Yu Hakusho: Convite ao Torneio dos Monstros</title>
     <desc lang="pt">Programação Yu Yu Hakusho: Convite ao Torneio dos Monstros na HALLO TV.</desc>
-  </programme>
-  <programme start="20261224162500 -0300" stop="20261224164900 -0300" channel="hallo_anime">
-    <title lang="pt">Yu Yu Hakusho: O Pequeno e Terrível Inimigo Linko</title>
-    <desc lang="pt">Programação Yu Yu Hakusho: O Pequeno e Terrível Inimigo Linko na HALLO TV.</desc>
-  </programme>
-  <programme start="20261224164900 -0300" stop="20261224171300 -0300" channel="hallo_anime">
-    <title lang="pt">Yu Yu Hakusho: Kurama e o seu Golpe da Flor</title>
-    <desc lang="pt">Programação Yu Yu Hakusho: Kurama e o seu Golpe da Flor na HALLO TV.</desc>
-  </programme>
-  <programme start="20261224171300 -0300" stop="20261224173700 -0300" channel="hallo_anime">
-    <title lang="pt">Yu Yu Hakusho: As Chamas Mortais</title>
-    <desc lang="pt">Programação Yu Yu Hakusho: As Chamas Mortais na HALLO TV.</desc>
-  </programme>
-  <programme start="20261224114000 -0300" stop="20261224130000 -0300" channel="hallo_doc">
-    <title lang="pt">Civilizações Antigas</title>
-    <desc lang="pt">Programação Civilizações Antigas na HALLO TV.</desc>
-  </programme>
-  <programme start="20261224130000 -0300" stop="20261224142000 -0300" channel="hallo_doc">
-    <title lang="pt">Vida Animal</title>
-    <desc lang="pt">Programação Vida Animal na HALLO TV.</desc>
-  </programme>
-  <programme start="20261224142000 -0300" stop="20261224154000 -0300" channel="hallo_doc">
-    <title lang="pt">Ciência &amp;amp; Tecnologia</title>
-    <desc lang="pt">Programação Ciência &amp;amp; Tecnologia na HALLO TV.</desc>
-  </programme>
-  <programme start="20261224154000 -0300" stop="20261224170000 -0300" channel="hallo_doc">
-    <title lang="pt">Mistérios da Terra</title>
-    <desc lang="pt">Programação Mistérios da Terra na HALLO TV.</desc>
   </programme>
   <programme start="20261224170000 -0300" stop="20261224182000 -0300" channel="hallo_doc">
     <title lang="pt">Grandes Biografias</title>
     <desc lang="pt">Programação Grandes Biografias na HALLO TV.</desc>
   </programme>
-  <programme start="20261224113500 -0300" stop="20261224133200 -0300" channel="hallo_movies">
-    <title lang="pt">RoboCop 2</title>
-    <desc lang="pt">Programação RoboCop 2 na HALLO TV.</desc>
+  <programme start="20261224182000 -0300" stop="20261224194000 -0300" channel="hallo_doc">
+    <title lang="pt">Natureza Selvagem</title>
+    <desc lang="pt">Programação Natureza Selvagem na HALLO TV.</desc>
   </programme>
-  <programme start="20261224133200 -0300" stop="20261224154200 -0300" channel="hallo_movies">
-    <title lang="pt">Mar em Fúria</title>
-    <desc lang="pt">Programação Mar em Fúria na HALLO TV.</desc>
+  <programme start="20261224194000 -0300" stop="20261224210000 -0300" channel="hallo_doc">
+    <title lang="pt">Universo &amp;amp; Cosmos</title>
+    <desc lang="pt">Programação Universo &amp;amp; Cosmos na HALLO TV.</desc>
   </programme>
-  <programme start="20261224154200 -0300" stop="20261224173600 -0300" channel="hallo_movies">
-    <title lang="pt">Daylight</title>
-    <desc lang="pt">Programação Daylight na HALLO TV.</desc>
+  <programme start="20261224210000 -0300" stop="20261224222000 -0300" channel="hallo_doc">
+    <title lang="pt">Civilizações Antigas</title>
+    <desc lang="pt">Programação Civilizações Antigas na HALLO TV.</desc>
   </programme>
-  <programme start="20261224114400 -0300" stop="20261224122900 -0300" channel="hallo_dorama">
-    <title lang="pt">Titoudao: A MENINA DOS FÓSFOROS</title>
-    <desc lang="pt">Programação Titoudao: A MENINA DOS FÓSFOROS na HALLO TV.</desc>
+  <programme start="20261224222000 -0300" stop="20261224234000 -0300" channel="hallo_doc">
+    <title lang="pt">Vida Animal</title>
+    <desc lang="pt">Programação Vida Animal na HALLO TV.</desc>
   </programme>
-  <programme start="20261224140400 -0300" stop="20261224143500 -0300" channel="hallo_dorama">
-    <title lang="pt">Last Madame: Episódio 8</title>
-    <desc lang="pt">Programação Last Madame: Episódio 8 na HALLO TV.</desc>
+  <programme start="20261224173600 -0300" stop="20261224191400 -0300" channel="hallo_movies">
+    <title lang="pt">Crocodilo Dundee</title>
+    <desc lang="pt">Programação Crocodilo Dundee na HALLO TV.</desc>
   </programme>
-  <programme start="20261224143600 -0300" stop="20261224152100 -0300" channel="hallo_dorama">
-    <title lang="pt">Titoudao: A MENINA DOS FÓSFOROS</title>
-    <desc lang="pt">Programação Titoudao: A MENINA DOS FÓSFOROS na HALLO TV.</desc>
+  <programme start="20261224191400 -0300" stop="20261224211300 -0300" channel="hallo_movies">
+    <title lang="pt">Efeito Borboleta</title>
+    <desc lang="pt">Programação Efeito Borboleta na HALLO TV.</desc>
   </programme>
-  <programme start="20261224165600 -0300" stop="20261224172700 -0300" channel="hallo_dorama">
-    <title lang="pt">Last Madame: Episódio 8</title>
-    <desc lang="pt">Programação Last Madame: Episódio 8 na HALLO TV.</desc>
+  <programme start="20261224211300 -0300" stop="20261224231400 -0300" channel="hallo_movies">
+    <title lang="pt">Os Espíritos</title>
+    <desc lang="pt">Programação Os Espíritos na HALLO TV.</desc>
+  </programme>
+  <programme start="20261224231400 -0300" stop="20261225011900 -0300" channel="hallo_movies">
+    <title lang="pt">Limite Vertical</title>
+    <desc lang="pt">Programação Limite Vertical na HALLO TV.</desc>
   </programme>
   <programme start="20261224172800 -0300" stop="20261224181300 -0300" channel="hallo_dorama">
     <title lang="pt">Titoudao: A MENINA DOS FÓSFOROS</title>
     <desc lang="pt">Programação Titoudao: A MENINA DOS FÓSFOROS na HALLO TV.</desc>
   </programme>
-  <programme start="20261224111700 -0300" stop="20261224125300 -0300" channel="hallo_movies_2">
-    <title lang="pt">Rambo II - A Missão</title>
-    <desc lang="pt">Programação Rambo II - A Missão na HALLO TV.</desc>
+  <programme start="20261224194800 -0300" stop="20261224201900 -0300" channel="hallo_dorama">
+    <title lang="pt">Last Madame: Episódio 8</title>
+    <desc lang="pt">Programação Last Madame: Episódio 8 na HALLO TV.</desc>
   </programme>
-  <programme start="20261224125300 -0300" stop="20261224143500 -0300" channel="hallo_movies_2">
-    <title lang="pt">RoboCop - O Policial do Futuro</title>
-    <desc lang="pt">Programação RoboCop - O Policial do Futuro na HALLO TV.</desc>
+  <programme start="20261224202000 -0300" stop="20261224210600 -0300" channel="hallo_dorama">
+    <title lang="pt">Titoudao: A MENINA DOS FÓSFOROS</title>
+    <desc lang="pt">Programação Titoudao: A MENINA DOS FÓSFOROS na HALLO TV.</desc>
   </programme>
-  <programme start="20261224143500 -0300" stop="20261224163200 -0300" channel="hallo_movies_2">
-    <title lang="pt">RoboCop 2</title>
-    <desc lang="pt">Programação RoboCop 2 na HALLO TV.</desc>
+  <programme start="20261224224000 -0300" stop="20261224231100 -0300" channel="hallo_dorama">
+    <title lang="pt">Last Madame: Episódio 8</title>
+    <desc lang="pt">Programação Last Madame: Episódio 8 na HALLO TV.</desc>
+  </programme>
+  <programme start="20261224231200 -0300" stop="20261224235800 -0300" channel="hallo_dorama">
+    <title lang="pt">Titoudao: A MENINA DOS FÓSFOROS</title>
+    <desc lang="pt">Programação Titoudao: A MENINA DOS FÓSFOROS na HALLO TV.</desc>
   </programme>
   <programme start="20261224163200 -0300" stop="20261224184200 -0300" channel="hallo_movies_2">
     <title lang="pt">Mar em Fúria</title>
     <desc lang="pt">Programação Mar em Fúria na HALLO TV.</desc>
   </programme>
-  <programme start="20261224115700 -0300" stop="20261224131400 -0300" channel="hallo_brasil">
-    <title lang="pt">Entrando Numa Roubada</title>
-    <desc lang="pt">Programação Entrando Numa Roubada na HALLO TV.</desc>
+  <programme start="20261224184200 -0300" stop="20261224203600 -0300" channel="hallo_movies_2">
+    <title lang="pt">Daylight</title>
+    <desc lang="pt">Programação Daylight na HALLO TV.</desc>
   </programme>
-  <programme start="20261224131400 -0300" stop="20261224143700 -0300" channel="hallo_brasil">
-    <title lang="pt">Federal</title>
-    <desc lang="pt">Programação Federal na HALLO TV.</desc>
+  <programme start="20261224203600 -0300" stop="20261224221400 -0300" channel="hallo_movies_2">
+    <title lang="pt">Crocodilo Dundee</title>
+    <desc lang="pt">Programação Crocodilo Dundee na HALLO TV.</desc>
   </programme>
-  <programme start="20261224143700 -0300" stop="20261224161900 -0300" channel="hallo_brasil">
-    <title lang="pt">Garota Dourada</title>
-    <desc lang="pt">Programação Garota Dourada na HALLO TV.</desc>
+  <programme start="20261224221400 -0300" stop="20261225001300 -0300" channel="hallo_movies_2">
+    <title lang="pt">Efeito Borboleta</title>
+    <desc lang="pt">Programação Efeito Borboleta na HALLO TV.</desc>
   </programme>
-  <programme start="20261224161900 -0300" stop="20261224173800 -0300" channel="hallo_brasil">
-    <title lang="pt">Jogo de Xadrez</title>
-    <desc lang="pt">Programação Jogo de Xadrez na HALLO TV.</desc>
+  <programme start="20261224173800 -0300" stop="20261224192000 -0300" channel="hallo_brasil">
+    <title lang="pt">Luzia Homem</title>
+    <desc lang="pt">Programação Luzia Homem na HALLO TV.</desc>
   </programme>
-  <programme start="20261224114000 -0300" stop="20261224130000 -0300" channel="hallo_music">
-    <title lang="pt">Rap Yo!</title>
-    <desc lang="pt">Programação Rap Yo! na HALLO TV.</desc>
-  </programme>
-  <programme start="20261224130000 -0300" stop="20261224142000 -0300" channel="hallo_music">
-    <title lang="pt">Pop dos 90</title>
-    <desc lang="pt">Programação Pop dos 90 na HALLO TV.</desc>
-  </programme>
-  <programme start="20261224142000 -0300" stop="20261224154000 -0300" channel="hallo_music">
-    <title lang="pt">MPB Clássicos</title>
-    <desc lang="pt">Programação MPB Clássicos na HALLO TV.</desc>
-  </programme>
-  <programme start="20261224154000 -0300" stop="20261224170000 -0300" channel="hallo_music">
-    <title lang="pt">Jazz &amp;amp; Bossa</title>
-    <desc lang="pt">Programação Jazz &amp;amp; Bossa na HALLO TV.</desc>
+  <programme start="20261224223300 -0300" stop="20261225001100 -0300" channel="hallo_brasil">
+    <title lang="pt">Meu Pé de Laranja Lima</title>
+    <desc lang="pt">Programação Meu Pé de Laranja Lima na HALLO TV.</desc>
   </programme>
   <programme start="20261224170000 -0300" stop="20261224182000 -0300" channel="hallo_music">
     <title lang="pt">Eletrônica dos 90</title>
     <desc lang="pt">Programação Eletrônica dos 90 na HALLO TV.</desc>
+  </programme>
+  <programme start="20261224182000 -0300" stop="20261224194000 -0300" channel="hallo_music">
+    <title lang="pt">Rock anos 80 Brasil</title>
+    <desc lang="pt">Programação Rock anos 80 Brasil na HALLO TV.</desc>
+  </programme>
+  <programme start="20261224194000 -0300" stop="20261224210000 -0300" channel="hallo_music">
+    <title lang="pt">Rock anos 80 Internacional</title>
+    <desc lang="pt">Programação Rock anos 80 Internacional na HALLO TV.</desc>
+  </programme>
+  <programme start="20261224210000 -0300" stop="20261224222000 -0300" channel="hallo_music">
+    <title lang="pt">Rap Yo!</title>
+    <desc lang="pt">Programação Rap Yo! na HALLO TV.</desc>
+  </programme>
+  <programme start="20261224222000 -0300" stop="20261224234000 -0300" channel="hallo_music">
+    <title lang="pt">Pop dos 90</title>
+    <desc lang="pt">Programação Pop dos 90 na HALLO TV.</desc>
   </programme>
 </tv>
