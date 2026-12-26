@@ -37,208 +37,200 @@
     <display-name lang="pt">Hallo Music</display-name>
     <icon src="http://hallo.tv.br"/>
   </channel>
-  <programme start="20261225172800 -0300" stop="20261225190900 -0300" channel="hallo_classic">
-    <title lang="pt">Meus Vizinhos São um Terror</title>
-    <desc lang="pt">Programação Meus Vizinhos São um Terror na HALLO TV.</desc>
+  <programme start="20261226064100 -0300" stop="20261226070300 -0300" channel="hallo_classic">
+    <title lang="pt">A Corrida Maluca: Episódio 7</title>
+    <desc lang="pt">Programação A Corrida Maluca: Episódio 7 na HALLO TV.</desc>
   </programme>
-  <programme start="20261225190900 -0300" stop="20261225204300 -0300" channel="hallo_classic">
-    <title lang="pt">Jogos Mortais II</title>
-    <desc lang="pt">Programação Jogos Mortais II na HALLO TV.</desc>
+  <programme start="20261226111300 -0300" stop="20261226124700 -0300" channel="hallo_classic">
+    <title lang="pt">Ruas de Fogo</title>
+    <desc lang="pt">Programação Ruas de Fogo na HALLO TV.</desc>
   </programme>
-  <programme start="20261225204300 -0300" stop="20261225221400 -0300" channel="hallo_classic">
-    <title lang="pt">O Caçador de Cabeças</title>
-    <desc lang="pt">Programação O Caçador de Cabeças na HALLO TV.</desc>
-  </programme>
-  <programme start="20261225174100 -0300" stop="20261225180300 -0300" channel="hallo_series">
-    <title lang="pt">Grey&#x27;s Anatomy: Quem Está Interessado em Quem?</title>
-    <desc lang="pt">Programação Grey&#x27;s Anatomy: Quem Está Interessado em Quem? na HALLO TV.</desc>
-  </programme>
-  <programme start="20261225180600 -0300" stop="20261225184900 -0300" channel="hallo_series">
-    <title lang="pt">Lost: Casa do Sol Nascente</title>
-    <desc lang="pt">Programação Lost: Casa do Sol Nascente na HALLO TV.</desc>
-  </programme>
-  <programme start="20261225184900 -0300" stop="20261225193200 -0300" channel="hallo_series">
-    <title lang="pt">Lost: A Mariposa</title>
-    <desc lang="pt">Programação Lost: A Mariposa na HALLO TV.</desc>
-  </programme>
-  <programme start="20261225193200 -0300" stop="20261225201600 -0300" channel="hallo_series">
-    <title lang="pt">Lost: Golpista</title>
-    <desc lang="pt">Programação Lost: Golpista na HALLO TV.</desc>
-  </programme>
-  <programme start="20261225201900 -0300" stop="20261225204500 -0300" channel="hallo_series">
-    <title lang="pt">A Feiticeira: O Anfitrião é um Lobisomem</title>
-    <desc lang="pt">Programação A Feiticeira: O Anfitrião é um Lobisomem na HALLO TV.</desc>
-  </programme>
-  <programme start="20261225204500 -0300" stop="20261225211000 -0300" channel="hallo_series">
-    <title lang="pt">A Feiticeira: A Magia do Bem Trajar</title>
-    <desc lang="pt">Programação A Feiticeira: A Magia do Bem Trajar na HALLO TV.</desc>
-  </programme>
-  <programme start="20261225211000 -0300" stop="20261225213600 -0300" channel="hallo_series">
-    <title lang="pt">A Feiticeira: Um Talento Muito Especial</title>
-    <desc lang="pt">Programação A Feiticeira: Um Talento Muito Especial na HALLO TV.</desc>
-  </programme>
-  <programme start="20261225213900 -0300" stop="20261225222800 -0300" channel="hallo_series">
+  <programme start="20261226053800 -0300" stop="20261226062600 -0300" channel="hallo_series">
     <title lang="pt">As Aventuras de Sarah Jane</title>
     <desc lang="pt">Programação As Aventuras de Sarah Jane na HALLO TV.</desc>
   </programme>
-  <programme start="20261225222800 -0300" stop="20261225231600 -0300" channel="hallo_series">
-    <title lang="pt">As Aventuras de Sarah Jane</title>
-    <desc lang="pt">Programação As Aventuras de Sarah Jane na HALLO TV.</desc>
+  <programme start="20261226055900 -0300" stop="20261226064700 -0300" channel="hallo_series">
+    <title lang="pt">MacGyver - Profissão: Perigo: O Pródigo</title>
+    <desc lang="pt">Programação MacGyver - Profissão: Perigo: O Pródigo na HALLO TV.</desc>
   </programme>
-  <programme start="20261225231600 -0300" stop="20261226000500 -0300" channel="hallo_series">
-    <title lang="pt">As Aventuras de Sarah Jane</title>
-    <desc lang="pt">Programação As Aventuras de Sarah Jane na HALLO TV.</desc>
+  <programme start="20261226064700 -0300" stop="20261226073500 -0300" channel="hallo_series">
+    <title lang="pt">MacGyver - Profissão: Perigo: Pesadelos</title>
+    <desc lang="pt">Programação MacGyver - Profissão: Perigo: Pesadelos na HALLO TV.</desc>
   </programme>
-  <programme start="20261225175900 -0300" stop="20261225181900 -0300" channel="hallo_anime">
-    <title lang="pt">Dragon Ball Z: Um Guerreiro Muito Poderoso com Antecedentes Históricos: O Irmão Mais Velho de Goku</title>
-    <desc lang="pt">Programação Dragon Ball Z: Um Guerreiro Muito Poderoso com Antecedentes Históricos: O Irmão Mais Velho de Goku na HALLO TV.</desc>
+  <programme start="20261226073500 -0300" stop="20261226082200 -0300" channel="hallo_series">
+    <title lang="pt">MacGyver - Profissão: Perigo: Pesadelos</title>
+    <desc lang="pt">Programação MacGyver - Profissão: Perigo: Pesadelos na HALLO TV.</desc>
   </programme>
-  <programme start="20261225181900 -0300" stop="20261225184000 -0300" channel="hallo_anime">
-    <title lang="pt">Dragon Ball Z: A Combinação Mais Forte Deste Mundo</title>
-    <desc lang="pt">Programação Dragon Ball Z: A Combinação Mais Forte Deste Mundo na HALLO TV.</desc>
+  <programme start="20261226082600 -0300" stop="20261226085100 -0300" channel="hallo_series">
+    <title lang="pt">A Feiticeira: Feitiço de Amor</title>
+    <desc lang="pt">Programação A Feiticeira: Feitiço de Amor na HALLO TV.</desc>
   </programme>
-  <programme start="20261225184000 -0300" stop="20261225190100 -0300" channel="hallo_anime">
-    <title lang="pt">Dragon Ball Z: Piccolo Usa Sua Melhor Estratégia! Gohan É um Garoto Chorão</title>
-    <desc lang="pt">Programação Dragon Ball Z: Piccolo Usa Sua Melhor Estratégia! Gohan É um Garoto Chorão na HALLO TV.</desc>
+  <programme start="20261226085100 -0300" stop="20261226091700 -0300" channel="hallo_series">
+    <title lang="pt">A Feiticeira: Isto é Normal?</title>
+    <desc lang="pt">Programação A Feiticeira: Isto é Normal? na HALLO TV.</desc>
   </programme>
-  <programme start="20261225192200 -0300" stop="20261225194500 -0300" channel="hallo_anime">
-    <title lang="pt">Naruto: Naruto Uzumaki Chegando!</title>
-    <desc lang="pt">Programação Naruto: Naruto Uzumaki Chegando! na HALLO TV.</desc>
+  <programme start="20261226091700 -0300" stop="20261226094300 -0300" channel="hallo_series">
+    <title lang="pt">A Feiticeira: Enfeitiçado?</title>
+    <desc lang="pt">Programação A Feiticeira: Enfeitiçado? na HALLO TV.</desc>
   </programme>
-  <programme start="20261225194500 -0300" stop="20261225200900 -0300" channel="hallo_anime">
+  <programme start="20261226094300 -0300" stop="20261226100800 -0300" channel="hallo_series">
+    <title lang="pt">A Feiticeira: Prenúncios</title>
+    <desc lang="pt">Programação A Feiticeira: Prenúncios na HALLO TV.</desc>
+  </programme>
+  <programme start="20261226101100 -0300" stop="20261226105400 -0300" channel="hallo_series">
+    <title lang="pt">Lost: Criada Por Outro</title>
+    <desc lang="pt">Programação Lost: Criada Por Outro na HALLO TV.</desc>
+  </programme>
+  <programme start="20261226105400 -0300" stop="20261226113700 -0300" channel="hallo_series">
+    <title lang="pt">Lost: Todos os Melhores Cowboys Têm Problemas Com o Pai</title>
+    <desc lang="pt">Programação Lost: Todos os Melhores Cowboys Têm Problemas Com o Pai na HALLO TV.</desc>
+  </programme>
+  <programme start="20261226055400 -0300" stop="20261226061700 -0300" channel="hallo_anime">
     <title lang="pt">Naruto: Meu Nome é Konohamaru!</title>
     <desc lang="pt">Programação Naruto: Meu Nome é Konohamaru! na HALLO TV.</desc>
   </programme>
-  <programme start="20261225200900 -0300" stop="20261225203200 -0300" channel="hallo_anime">
-    <title lang="pt">Naruto: Sasuke e Sakura: Amigos ou Inimigos?</title>
-    <desc lang="pt">Programação Naruto: Sasuke e Sakura: Amigos ou Inimigos? na HALLO TV.</desc>
+  <programme start="20261226062300 -0300" stop="20261226064600 -0300" channel="hallo_anime">
+    <title lang="pt">Naruto: O Juramento de Dor</title>
+    <desc lang="pt">Programação Naruto: O Juramento de Dor na HALLO TV.</desc>
   </programme>
-  <programme start="20261225205600 -0300" stop="20261225212000 -0300" channel="hallo_anime">
-    <title lang="pt">Naruto: Você Falhou! A Decisão Final de Kakashi</title>
-    <desc lang="pt">Programação Naruto: Você Falhou! A Decisão Final de Kakashi na HALLO TV.</desc>
+  <programme start="20261226064600 -0300" stop="20261226071000 -0300" channel="hallo_anime">
+    <title lang="pt">Naruto: Kakashi: O Guerreiro Sharingan</title>
+    <desc lang="pt">Programação Naruto: Kakashi: O Guerreiro Sharingan na HALLO TV.</desc>
   </programme>
-  <programme start="20261225212000 -0300" stop="20261225214400 -0300" channel="hallo_anime">
-    <title lang="pt">Yu Yu Hakusho: A Morte</title>
-    <desc lang="pt">Programação Yu Yu Hakusho: A Morte na HALLO TV.</desc>
+  <programme start="20261226071000 -0300" stop="20261226073400 -0300" channel="hallo_anime">
+    <title lang="pt">Naruto: A Floresta do Chakra</title>
+    <desc lang="pt">Programação Naruto: A Floresta do Chakra na HALLO TV.</desc>
   </programme>
-  <programme start="20261225214400 -0300" stop="20261225220700 -0300" channel="hallo_anime">
-    <title lang="pt">Yu Yu Hakusho: No Mundo Espiritual: Teste da Ressurreição</title>
-    <desc lang="pt">Programação Yu Yu Hakusho: No Mundo Espiritual: Teste da Ressurreição na HALLO TV.</desc>
+  <programme start="20261226075700 -0300" stop="20261226082100 -0300" channel="hallo_anime">
+    <title lang="pt">Yu Yu Hakusho: Convite ao Torneio dos Monstros</title>
+    <desc lang="pt">Programação Yu Yu Hakusho: Convite ao Torneio dos Monstros na HALLO TV.</desc>
   </programme>
-  <programme start="20261225220700 -0300" stop="20261225223100 -0300" channel="hallo_anime">
-    <title lang="pt">Yu Yu Hakusho: A Promessa de um Homem</title>
-    <desc lang="pt">Programação Yu Yu Hakusho: A Promessa de um Homem na HALLO TV.</desc>
+  <programme start="20261226082100 -0300" stop="20261226084500 -0300" channel="hallo_anime">
+    <title lang="pt">Yu Yu Hakusho: Partida para a Ilha das Trevas</title>
+    <desc lang="pt">Programação Yu Yu Hakusho: Partida para a Ilha das Trevas na HALLO TV.</desc>
   </programme>
-  <programme start="20261225225500 -0300" stop="20261225231800 -0300" channel="hallo_anime">
-    <title lang="pt">Yu Yu Hakusho: A Ressurreição: A Nova Missão</title>
-    <desc lang="pt">Programação Yu Yu Hakusho: A Ressurreição: A Nova Missão na HALLO TV.</desc>
+  <programme start="20261226084500 -0300" stop="20261226090800 -0300" channel="hallo_anime">
+    <title lang="pt">Yu Yu Hakusho: O Pequeno e Terrível Inimigo Linko</title>
+    <desc lang="pt">Programação Yu Yu Hakusho: O Pequeno e Terrível Inimigo Linko na HALLO TV.</desc>
   </programme>
-  <programme start="20261225231900 -0300" stop="20261225234200 -0300" channel="hallo_anime">
-    <title lang="pt">Os Cavaleiros do Zodíaco: As Lendas de Uma Nova Era</title>
-    <desc lang="pt">Programação Os Cavaleiros do Zodíaco: As Lendas de Uma Nova Era na HALLO TV.</desc>
+  <programme start="20261226090800 -0300" stop="20261226093200 -0300" channel="hallo_anime">
+    <title lang="pt">Yu Yu Hakusho: Kurama e o seu Golpe da Flor</title>
+    <desc lang="pt">Programação Yu Yu Hakusho: Kurama e o seu Golpe da Flor na HALLO TV.</desc>
   </programme>
-  <programme start="20261225170000 -0300" stop="20261225182000 -0300" channel="hallo_doc">
+  <programme start="20261226095600 -0300" stop="20261226102000 -0300" channel="hallo_anime">
+    <title lang="pt">Rave Master: Episódio 45</title>
+    <desc lang="pt">Programação Rave Master: Episódio 45 na HALLO TV.</desc>
+  </programme>
+  <programme start="20261226102000 -0300" stop="20261226104400 -0300" channel="hallo_anime">
+    <title lang="pt">Rave Master: Episódio 46</title>
+    <desc lang="pt">Programação Rave Master: Episódio 46 na HALLO TV.</desc>
+  </programme>
+  <programme start="20261226104400 -0300" stop="20261226110800 -0300" channel="hallo_anime">
+    <title lang="pt">Rave Master: Episódio 47</title>
+    <desc lang="pt">Programação Rave Master: Episódio 47 na HALLO TV.</desc>
+  </programme>
+  <programme start="20261226110800 -0300" stop="20261226113200 -0300" channel="hallo_anime">
+    <title lang="pt">Rave Master: Episódio 48</title>
+    <desc lang="pt">Programação Rave Master: Episódio 48 na HALLO TV.</desc>
+  </programme>
+  <programme start="20261226050000 -0300" stop="20261226062000 -0300" channel="hallo_doc">
     <title lang="pt">Natureza Selvagem</title>
     <desc lang="pt">Programação Natureza Selvagem na HALLO TV.</desc>
   </programme>
-  <programme start="20261225182000 -0300" stop="20261225194000 -0300" channel="hallo_doc">
+  <programme start="20261226062000 -0300" stop="20261226074000 -0300" channel="hallo_doc">
     <title lang="pt">Universo &amp;amp; Cosmos</title>
     <desc lang="pt">Programação Universo &amp;amp; Cosmos na HALLO TV.</desc>
   </programme>
-  <programme start="20261225194000 -0300" stop="20261225210000 -0300" channel="hallo_doc">
+  <programme start="20261226074000 -0300" stop="20261226090000 -0300" channel="hallo_doc">
     <title lang="pt">História do Brasil</title>
     <desc lang="pt">Programação História do Brasil na HALLO TV.</desc>
   </programme>
-  <programme start="20261225210000 -0300" stop="20261225222000 -0300" channel="hallo_doc">
+  <programme start="20261226090000 -0300" stop="20261226102000 -0300" channel="hallo_doc">
+    <title lang="pt">Civilizações Antigas</title>
+    <desc lang="pt">Programação Civilizações Antigas na HALLO TV.</desc>
+  </programme>
+  <programme start="20261226102000 -0300" stop="20261226114000 -0300" channel="hallo_doc">
     <title lang="pt">Vida Animal</title>
     <desc lang="pt">Programação Vida Animal na HALLO TV.</desc>
   </programme>
-  <programme start="20261225222000 -0300" stop="20261225234000 -0300" channel="hallo_doc">
-    <title lang="pt">Ciência &amp;amp; Tecnologia</title>
-    <desc lang="pt">Programação Ciência &amp;amp; Tecnologia na HALLO TV.</desc>
+  <programme start="20261226050100 -0300" stop="20261226063500 -0300" channel="hallo_movies">
+    <title lang="pt">Essas Garotas</title>
+    <desc lang="pt">Programação Essas Garotas na HALLO TV.</desc>
   </programme>
-  <programme start="20261225163300 -0300" stop="20261225181400 -0300" channel="hallo_movies">
-    <title lang="pt">Rede de Corrupção</title>
-    <desc lang="pt">Programação Rede de Corrupção na HALLO TV.</desc>
+  <programme start="20261226055900 -0300" stop="20261226075400 -0300" channel="hallo_movies">
+    <title lang="pt">Con Air: A Rota da Fuga</title>
+    <desc lang="pt">Programação Con Air: A Rota da Fuga na HALLO TV.</desc>
   </programme>
-  <programme start="20261225181400 -0300" stop="20261225195800 -0300" channel="hallo_movies">
-    <title lang="pt">Volcano - A Fúria</title>
-    <desc lang="pt">Programação Volcano - A Fúria na HALLO TV.</desc>
+  <programme start="20261226074600 -0300" stop="20261226092500 -0300" channel="hallo_movies">
+    <title lang="pt">Vovó... Zona</title>
+    <desc lang="pt">Programação Vovó... Zona na HALLO TV.</desc>
   </programme>
-  <programme start="20261225195800 -0300" stop="20261225215500 -0300" channel="hallo_movies">
-    <title lang="pt">Um Príncipe em Nova York</title>
-    <desc lang="pt">Programação Um Príncipe em Nova York na HALLO TV.</desc>
+  <programme start="20261226112100 -0300" stop="20261226132000 -0300" channel="hallo_movies">
+    <title lang="pt">Quem Vai Ficar com Mary?</title>
+    <desc lang="pt">Programação Quem Vai Ficar com Mary? na HALLO TV.</desc>
   </programme>
-  <programme start="20261225215500 -0300" stop="20261225233800 -0300" channel="hallo_movies">
-    <title lang="pt">Curtindo a Vida Adoidado</title>
-    <desc lang="pt">Programação Curtindo a Vida Adoidado na HALLO TV.</desc>
-  </programme>
-  <programme start="20261225172800 -0300" stop="20261225181300 -0300" channel="hallo_dorama">
+  <programme start="20261226055900 -0300" stop="20261226064500 -0300" channel="hallo_dorama">
     <title lang="pt">Titoudao: A MENINA DOS FÓSFOROS</title>
     <desc lang="pt">Programação Titoudao: A MENINA DOS FÓSFOROS na HALLO TV.</desc>
   </programme>
-  <programme start="20261225194800 -0300" stop="20261225201900 -0300" channel="hallo_dorama">
+  <programme start="20261226082000 -0300" stop="20261226085000 -0300" channel="hallo_dorama">
     <title lang="pt">Last Madame: Episódio 8</title>
     <desc lang="pt">Programação Last Madame: Episódio 8 na HALLO TV.</desc>
   </programme>
-  <programme start="20261225202000 -0300" stop="20261225210600 -0300" channel="hallo_dorama">
+  <programme start="20261226085200 -0300" stop="20261226093700 -0300" channel="hallo_dorama">
     <title lang="pt">Titoudao: A MENINA DOS FÓSFOROS</title>
     <desc lang="pt">Programação Titoudao: A MENINA DOS FÓSFOROS na HALLO TV.</desc>
   </programme>
-  <programme start="20261225224000 -0300" stop="20261225231100 -0300" channel="hallo_dorama">
+  <programme start="20261226111200 -0300" stop="20261226114300 -0300" channel="hallo_dorama">
     <title lang="pt">Last Madame: Episódio 8</title>
     <desc lang="pt">Programação Last Madame: Episódio 8 na HALLO TV.</desc>
   </programme>
-  <programme start="20261225231200 -0300" stop="20261225235800 -0300" channel="hallo_dorama">
-    <title lang="pt">Titoudao: A MENINA DOS FÓSFOROS</title>
-    <desc lang="pt">Programação Titoudao: A MENINA DOS FÓSFOROS na HALLO TV.</desc>
+  <programme start="20261226042700 -0300" stop="20261226061000 -0300" channel="hallo_movies_2">
+    <title lang="pt">Um Tira da Pesada 2</title>
+    <desc lang="pt">Programação Um Tira da Pesada 2 na HALLO TV.</desc>
   </programme>
-  <programme start="20261225193300 -0300" stop="20261225211400 -0300" channel="hallo_movies_2">
-    <title lang="pt">Rede de Corrupção</title>
-    <desc lang="pt">Programação Rede de Corrupção na HALLO TV.</desc>
+  <programme start="20261226061000 -0300" stop="20261226080100 -0300" channel="hallo_movies_2">
+    <title lang="pt">Um Tira no Jardim de Infância</title>
+    <desc lang="pt">Programação Um Tira no Jardim de Infância na HALLO TV.</desc>
   </programme>
-  <programme start="20261225211400 -0300" stop="20261225225800 -0300" channel="hallo_movies_2">
-    <title lang="pt">Volcano - A Fúria</title>
-    <desc lang="pt">Programação Volcano - A Fúria na HALLO TV.</desc>
+  <programme start="20261226080100 -0300" stop="20261226093500 -0300" channel="hallo_movies_2">
+    <title lang="pt">Essas Garotas</title>
+    <desc lang="pt">Programação Essas Garotas na HALLO TV.</desc>
   </programme>
-  <programme start="20261225225800 -0300" stop="20261226005500 -0300" channel="hallo_movies_2">
-    <title lang="pt">Um Príncipe em Nova York</title>
-    <desc lang="pt">Programação Um Príncipe em Nova York na HALLO TV.</desc>
+  <programme start="20261226085900 -0300" stop="20261226105400 -0300" channel="hallo_movies_2">
+    <title lang="pt">Con Air: A Rota da Fuga</title>
+    <desc lang="pt">Programação Con Air: A Rota da Fuga na HALLO TV.</desc>
   </programme>
-  <programme start="20261225175900 -0300" stop="20261225193000 -0300" channel="hallo_brasil">
+  <programme start="20261226104600 -0300" stop="20261226122500 -0300" channel="hallo_movies_2">
+    <title lang="pt">Vovó... Zona</title>
+    <desc lang="pt">Programação Vovó... Zona na HALLO TV.</desc>
+  </programme>
+  <programme start="20261226055900 -0300" stop="20261226073000 -0300" channel="hallo_brasil">
     <title lang="pt">Verônica: Jogo Sobrenatural</title>
     <desc lang="pt">Programação Verônica: Jogo Sobrenatural na HALLO TV.</desc>
   </programme>
-  <programme start="20261225193000 -0300" stop="20261225210700 -0300" channel="hallo_brasil">
-    <title lang="pt">S.O.S.: Mulheres ao Mar 2</title>
-    <desc lang="pt">Programação S.O.S.: Mulheres ao Mar 2 na HALLO TV.</desc>
+  <programme start="20261226085800 -0300" stop="20261226104100 -0300" channel="hallo_brasil">
+    <title lang="pt">Garota Dourada</title>
+    <desc lang="pt">Programação Garota Dourada na HALLO TV.</desc>
   </programme>
-  <programme start="20261225210700 -0300" stop="20261225223900 -0300" channel="hallo_brasil">
-    <title lang="pt">Ó Paí, Ó</title>
-    <desc lang="pt">Programação Ó Paí, Ó na HALLO TV.</desc>
-  </programme>
-  <programme start="20261225223900 -0300" stop="20261226001100 -0300" channel="hallo_brasil">
-    <title lang="pt">Muita Calma Nessa Hora</title>
-    <desc lang="pt">Programação Muita Calma Nessa Hora na HALLO TV.</desc>
-  </programme>
-  <programme start="20261225170000 -0300" stop="20261225182000 -0300" channel="hallo_music">
+  <programme start="20261226050000 -0300" stop="20261226062000 -0300" channel="hallo_music">
     <title lang="pt">Rock anos 80 Brasil</title>
     <desc lang="pt">Programação Rock anos 80 Brasil na HALLO TV.</desc>
   </programme>
-  <programme start="20261225182000 -0300" stop="20261225194000 -0300" channel="hallo_music">
+  <programme start="20261226062000 -0300" stop="20261226074000 -0300" channel="hallo_music">
     <title lang="pt">Rock anos 80 Internacional</title>
     <desc lang="pt">Programação Rock anos 80 Internacional na HALLO TV.</desc>
   </programme>
-  <programme start="20261225194000 -0300" stop="20261225210000 -0300" channel="hallo_music">
+  <programme start="20261226074000 -0300" stop="20261226090000 -0300" channel="hallo_music">
     <title lang="pt">Funk &amp;amp; Soul</title>
     <desc lang="pt">Programação Funk &amp;amp; Soul na HALLO TV.</desc>
   </programme>
-  <programme start="20261225210000 -0300" stop="20261225222000 -0300" channel="hallo_music">
+  <programme start="20261226090000 -0300" stop="20261226102000 -0300" channel="hallo_music">
+    <title lang="pt">Rap Yo!</title>
+    <desc lang="pt">Programação Rap Yo! na HALLO TV.</desc>
+  </programme>
+  <programme start="20261226102000 -0300" stop="20261226114000 -0300" channel="hallo_music">
     <title lang="pt">Pop dos 90</title>
     <desc lang="pt">Programação Pop dos 90 na HALLO TV.</desc>
-  </programme>
-  <programme start="20261225222000 -0300" stop="20261225234000 -0300" channel="hallo_music">
-    <title lang="pt">MPB Clássicos</title>
-    <desc lang="pt">Programação MPB Clássicos na HALLO TV.</desc>
   </programme>
 </tv>
